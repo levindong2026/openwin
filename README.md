@@ -26,7 +26,7 @@ OpenWin is a small app picker for Windows. Tick what you need, copy the generate
 
 ## What it includes
 
-- 271 apps in 11 categories.
+- 272 apps in 11 categories.
 - Search by name, publisher, package ID, description, or category.
 - Quick picks for a fresh PC, development, gaming, and student setups.
 - Details for each app, including its package ID, homepage, and catalog check date.

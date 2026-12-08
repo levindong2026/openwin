@@ -2,7 +2,7 @@
   "meta": {
     "name": "OpenWin app picker",
     "description": "A fixed, curated set of Windows apps installed with winget or the Microsoft Store.",
-    "count": 271,
+    "count": 272,
     "categories": 11,
     "verifiedOn": "2026-11-23",
     "wingetVersion": "1.29.380",
@@ -1595,6 +1595,16 @@
       "category": "multimedia",
       "source": "winget",
       "icon": "icons/codecguide.klitecodecpack.standard.png"
+    },
+    {
+      "id": "Klakk.Klakk",
+      "name": "Klakk",
+      "publisher": "Klakk",
+      "description": "Klakk plays mechanical keyboard sounds in Windows apps. The three-day trial starts on first launch, followed by a one-time purchase.",
+      "homepage": "https://tryklakk.com/en/windows/",
+      "category": "multimedia",
+      "source": "winget",
+      "icon": "icons/klakk.klakk.png"
     },
     {
       "id": "XBMCFoundation.Kodi",
